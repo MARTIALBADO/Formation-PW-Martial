@@ -1,0 +1,14 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Variables d'environnement (mots de passe, clés) : jamais sur Git
+.env
+
+# Tests générés par playwright-bdd
+.features-gen/
